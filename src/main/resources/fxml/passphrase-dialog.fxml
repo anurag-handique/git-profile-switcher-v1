@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<DialogPane xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <content>
+      <VBox spacing="10.0">
+         <children>
+            <Label text="Enter passphrase to encrypt your Git profiles:" />
+            <PasswordField fx:id="passphraseField" />
+            <Label text="Confirm passphrase:" />
+            <PasswordField fx:id="confirmPassphraseField" />
+            <CheckBox fx:id="showPassphraseCheckBox" mnemonicParsing="false" onAction="#handleShowPassphrase" text="Show passphrase" />
+         </children>
+         <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+         </padding>
+      </VBox>
+   </content>
+</DialogPane>
