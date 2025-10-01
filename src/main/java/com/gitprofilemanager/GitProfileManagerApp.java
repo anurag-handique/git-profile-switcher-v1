@@ -61,6 +61,30 @@ public class GitProfileManagerApp extends Application {
     }
     
     public static void main(String[] args) {
+        // Display startup banner
+        displayStartupBanner();
         launch(args);
+    }
+    
+    private static void displayStartupBanner() {
+        System.out.println("===============================================");
+        System.out.println("           GIT PROFILE MANAGER v1.0.0");
+        System.out.println("===============================================");
+        System.out.println();
+        System.out.println("FEATURES:");
+        System.out.println("• Manage multiple Git credential profiles");
+        System.out.println("• Secure profile encryption with passphrase");
+        System.out.println("• Cross-platform support (Windows, macOS, Linux)");
+        System.out.println("• Easy profile switching with one click");
+        System.out.println("• Profile audit and activity tracking");
+        System.out.println("• Modern JavaFX user interface");
+        System.out.println();
+        System.out.println("DEVELOPER: ANurag Handique");
+        System.out.println("VERSION: 1.0.0");
+        System.out.println("BUILD: Java 17 + JavaFX 21");
+        System.out.println();
+        System.out.println("Starting application...");
+        System.out.println("===============================================");
+        System.out.println();
     }
 }
